@@ -13,8 +13,8 @@ infinite coheight is retained, never converted to zero with `toNat`.
 
 This definition works for singular generators and reducible or nonreduced
 ambient varieties. It does not use smooth relative dimension or subtract
-natural-number dimensions. No equality with local-ring dimension or other
-codimension definitions is claimed here.
+natural-number dimensions. [Note 0035](0035-cycle-finite-codimension.md) subsequently identifies this
+codimension with local-ring Krull dimension and proves finiteness.
 
 ## Subgroups and coefficients
 
@@ -32,7 +32,7 @@ generators have degree `p`. A cycle belonging to two distinct finite degrees
 is zero, by `eq_zero_of_mem_codimensionCycles_of_ne`.
 
 [Note 0029](0029-cycle-components.md) adds component projections and finite
-reconstruction indexed by `ℕ∞`. The API does not yet establish finiteness
-of every generator's codimension,
-a direct-sum decomposition of all cycles, dimension formulas for affine or
-projective spaces, rational equivalence, or cycle classes in cohomology.
+reconstruction indexed by `ℕ∞`. [Note 0031](0031-cycle-direct-sum.md) packages the direct-sum decomposition,
+and [note 0035](0035-cycle-finite-codimension.md) excludes infinite generator
+codimensions. Dimension formulas for standard spaces in this convention,
+rational equivalence, and cohomological cycle classes remain future work.
