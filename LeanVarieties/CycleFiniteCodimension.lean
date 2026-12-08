@@ -38,7 +38,7 @@ lemma generatorCodimension_ne_top (x : X.toScheme) :
     generatorCodimension x ≠ ⊤ := by
   have : IsLocallyNoetherian X.toScheme :=
     LocallyOfFiniteType.isLocallyNoetherian X.structureMap
-  have h := ringKrullDim_ne_top (X.toScheme.presheaf.stalk x)
+  have h : ringKrullDim (X.toScheme.presheaf.stalk x) ≠ ⊤ := ringKrullDim_ne_top
   intro hx
   apply h
   rw [← generatorCodimension_eq_stalkKrullDim x, hx, WithBot.coe_top]
