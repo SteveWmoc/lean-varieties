@@ -54,6 +54,9 @@ The library currently provides:
   coefficient supports; positive and negative parts preserve codimension.
   The cycle group is additively equivalent to finitely supported integer
   functions, and every assignment on generators extends uniquely to an additive map.
+  Generator codimension agrees with the Krull dimension of the generic-point
+  stalk; every generator has finite codimension and the infinite-degree
+  component vanishes.
 
 Projectivity means admitting a closed immersion over the base into some finite
 projective space; it implies properness. Fixed dimension uses mathlib's
@@ -62,9 +65,9 @@ singular schemes. Closed subschemes can be singular or nonreduced, so their
 smoothness and dimension require separate hypotheses.
 
 Chow groups, analytification, cohomology, Hodge structures, and a statement
-of the Hodge conjecture remain outside the API. Reconstruction includes a
-possible infinite-codimension component; finiteness of all generator codimensions,
-and comparisons with other dimension conventions are not yet proved.
+of the Hodge conjecture remain outside the API. The existing direct-sum equivalence is still indexed by `ℕ∞`, although its
+infinite-degree component is now proved zero. A natural-number-indexed
+repackaging and other dimension comparisons remain future work.
 
 ## Build and use
 
@@ -135,6 +138,7 @@ All module names below have the prefix `LeanVarieties.`.
 | [CycleSupport](LeanVarieties/CycleSupport.lean) | Closed geometric support and effective addition without cancellation |
 | [CycleEffectiveDecomposition](LeanVarieties/CycleEffectiveDecomposition.lean) | Canonical positive and negative parts, uniqueness, support, and codimension |
 | [CycleUniversalProperty](LeanVarieties/CycleUniversalProperty.lean) | Finite coefficient equivalence and unique additive extension from generators |
+| [CycleFiniteCodimension](LeanVarieties/CycleFiniteCodimension.lean) | Local-ring dimension comparison, finite generator degrees, and vanishing at infinity |
 
 ## Documentation and checks
 
