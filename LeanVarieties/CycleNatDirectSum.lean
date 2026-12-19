@@ -85,7 +85,7 @@ lemma natDirectSumEquiv_apply_coe (c : X.Cycle) (d : ℕ) :
   rw [← natDirectSumEquiv_symm_apply, AddEquiv.symm_apply_apply] at h
   exact h.symm
 
-/-- A homogeneous generator in the direct sum assembleNats to that same cycle. -/
+/-- A cycle of pure codimension maps to the corresponding summand. -/
 @[simp]
 lemma natDirectSumEquiv_of (d : ℕ) (c : codimensionCycles X d) :
     natDirectSumEquiv X (c : X.Cycle) =
