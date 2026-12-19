@@ -32,3 +32,4 @@ import LeanVarieties.CycleSupport
 import LeanVarieties.CycleEffectiveDecomposition
 import LeanVarieties.CycleUniversalProperty
 import LeanVarieties.CycleFiniteCodimension
+import LeanVarieties.CycleNatDirectSum
