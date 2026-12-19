@@ -65,9 +65,9 @@ singular schemes. Closed subschemes can be singular or nonreduced, so their
 smoothness and dimension require separate hypotheses.
 
 Chow groups, analytification, cohomology, Hodge structures, and a statement
-of the Hodge conjecture remain outside the API. The existing direct-sum equivalence is still indexed by `ℕ∞`, although its
-infinite-degree component is now proved zero. A natural-number-indexed
-repackaging and other dimension comparisons remain future work.
+of the Hodge conjecture remain outside the API. `Cycle.natDirectSumEquiv` identifies the cycle group with the direct sum of
+`codimensionCycles X p` over natural numbers `p`. Its inverse adds the
+components. The original `ℕ∞` grading remains available.
 
 ## Build and use
 
@@ -139,6 +139,7 @@ All module names below have the prefix `LeanVarieties.`.
 | [CycleEffectiveDecomposition](LeanVarieties/CycleEffectiveDecomposition.lean) | Canonical positive and negative parts, uniqueness, support, and codimension |
 | [CycleUniversalProperty](LeanVarieties/CycleUniversalProperty.lean) | Finite coefficient equivalence and unique additive extension from generators |
 | [CycleFiniteCodimension](LeanVarieties/CycleFiniteCodimension.lean) | Local-ring dimension comparison, finite generator degrees, and vanishing at infinity |
+| [CycleNatDirectSum](LeanVarieties/CycleNatDirectSum.lean) | Natural codimension grading and coordinate recovery |
 
 ## Documentation and checks
 
